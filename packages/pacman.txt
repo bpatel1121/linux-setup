@@ -18,6 +18,7 @@ fastfetch
 fd
 firefox
 fzf
+gcc-fortran
 git
 github-cli
 gnome-keyring
@@ -59,6 +60,7 @@ qt6ct
 qt6-imageformats
 qt6-wayland
 quickshell
+r
 ripgrep
 rustup
 sbctl
@@ -70,6 +72,12 @@ spotify-launcher
 starship
 sudo
 swaync
+texlive-basic
+texlive-fontsrecommended
+texlive-latex
+texlive-latexextra
+texlive-latexrecommended
+texlive-luatex
 tmux
 todoman
 ttf-jetbrains-mono-nerd
