@@ -17,7 +17,9 @@ efibootmgr
 fastfetch
 fd
 firefox
+foot
 fzf
+gamemode
 gcc-fortran
 git
 github-cli
@@ -32,7 +34,8 @@ hyprsunset          # night light on a schedule (hypr/hyprsunset.conf)
 jre-openjdk
 khal
 lazygit
-libnotify           # notify-send: screenshot receipts, the lock warning, the calendar daemon
+libnotify        # notify-send: screenshot receipts, the lock warning, the calendar daemon
+lib32-gamemode
 linux
 linux-firmware
 linux-headers
@@ -41,9 +44,11 @@ lvm2
 man-db
 man-pages
 mkinitcpio
+ncdu
 neovim
 networkmanager
 noto-fonts-emoji
+obs-studio
 obsidian
 openssh
 pacman-contrib
@@ -70,6 +75,7 @@ slurp
 sof-firmware
 spotify-launcher
 starship
+steam
 sudo
 swaync
 texlive-basic
@@ -85,12 +91,15 @@ ufw
 unzip
 upower              # the battery chip reads UPower over DBus (Quickshell.Services.UPower)
 vdirsyncer
+wezterm
 wget
 wireplumber
 wl-clipboard
 xdg-desktop-portal-gtk
 xdg-desktop-portal-hyprland
 yazi
+zathura
+zathura-pdf-mupdf
 zoxide
 zram-generator
 zsh
